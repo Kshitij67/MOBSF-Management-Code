@@ -1,0 +1,14 @@
+{
+  "name": "dockerrode-poc",
+  "version": "1.0.0",
+  "description": "Basic DockerRode POC in Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dockerode": "^4.0.9",
+    "express": "^4.18.2"
+  },
+  "type":"module" 
+}
